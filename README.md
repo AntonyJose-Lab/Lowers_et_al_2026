@@ -1,4 +1,4 @@
-#SID-1, unlike its paralogs, supports import of double-stranded RNA and mutating its residues can alter its levels in vivo
+# SID-1, unlike its paralogs, supports import of double-stranded RNA and mutating its residues can alter its levels <i>in vivo</i>
 
 Victoria A. Lowers<sup>1</sup>, Wesley C. DeMontigny<sup>1</sup>, Rowan A. Cain<sup>1</sup>, and Antony M. Jose<sup>1</sup>
 
@@ -6,13 +6,13 @@ Victoria A. Lowers<sup>1</sup>, Wesley C. DeMontigny<sup>1</sup>, Rowan A. Cain<
 
 <sup>*</sup>Corresponding author email:  amjose@umd.edu
 
-This paper evaluates the response of <i>C. elegans </i> animals to imported double-stranded RNA when (Systemic RNA Interference Defective) SID-1 and/or its paralogs are mutated, when animals are in the dauer stage, when SID-1 is tagged with a fluorescent protein at certain positions, and when a number of SID-1 residues are altered. Measures of fluroescence from animals carrying SID-1 tagged variants are computed. An <i>in silico<i> screen for residues that increase the confidence of AlphaFold3-predicted interactions between SID-1 and double-stranded RNA is reported. The phylogenetic relationships between SID-1 family proteins are reported.  
+This paper evaluates the response of <i>C. elegans </i> animals to imported double-stranded RNA when (Systemic RNA Interference Defective) SID-1 and/or its paralogs are mutated, when animals are in the dauer stage, when SID-1 is tagged with a fluorescent protein at certain positions, and when a number of SID-1 residues are altered. Measures of fluroescence from animals carrying SID-1 tagged variants are computed. An <i>in silico</i> screen for residues that increase the confidence of AlphaFold3-predicted interactions between SID-1 and double-stranded RNA is reported. The phylogenetic relationships between SID-1 family proteins are reported.  
 
 The R/Fiji scripts used for analyzing gene silencing, sequence analysis, and fluorescent imaging data, and the shell commands/python scripts used for the phylogenetic analysis of SID-1 and the AlphaFold3  screen are included here. 
 
 Please change paths in all code as needed before use.
 
-##Project Structure 
+## Project Structure 
 - `phenotype_and_sequence_analysis/`: Assessments of gene silencing and fluorescence intensity (Author: VAL)
     - This folder includes subfolders corresponding to each figure in the preprint, including the processed data files for plotting and the R codes used to visualize the data. Fiji macros used to quantify image data and an excel sheet for calculating statistics on single proportions are also included. Open R code from within `Lowers_et_al_2026.Rproj` to preserve relative paths to sample data. 
 
