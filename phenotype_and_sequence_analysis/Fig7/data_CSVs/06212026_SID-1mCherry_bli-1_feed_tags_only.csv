@@ -1,0 +1,5 @@
+﻿strain,total_n,Sum of blistered,Sum of non-blistered,percent_bli,lower_limit,upper_limit
+SID-1(R172W/A173T)[A399]::mCherry,448,0,448,0,0,0.010598734
+SID-1(S536I)::[A399]mCherry,435,0,435,0,0,0.010912674
+SID-1[A399]::mCherry,417,409,8,0.980815348,0.961045053,0.991052632
+wild type,566,566,0,1,0.991595834,1

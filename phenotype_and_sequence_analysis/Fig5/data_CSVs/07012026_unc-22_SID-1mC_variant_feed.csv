@@ -1,0 +1,5 @@
+﻿strain,ref,total_n,twitching,non_twitching,lower_limit,upper_limit,fraction_twitch
+SID-1[A399]::mCherry,AMJ1438,75,75,0,0.939287169,1,1
+SID-1[A399]::linker::mCherry,AMJ1483,75,73,2,0.898243412,0.995367789,0.973333333
+SID-1[R364]::mCherry,AMJ1850,75,75,0,0.939287169,1,1
+wild type,N2,75,75,0,0.939287169,1,1
